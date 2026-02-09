@@ -1,0 +1,69 @@
+{
+  "agent_name": "Twitter Search Agent",
+  "agent_id": "6989ed9dd23e37d4cef3e2a0",
+  "agent_purpose": "Search and retrieve recent tweets from Twitter based on username or keyword queries",
+  "description": "Returns tweet search results with text, author info, timestamps, and engagement metrics",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "query": "string",
+        "total_results": "number"
+      },
+      "items": [
+        {
+          "tweet_text": "string",
+          "author_name": "string",
+          "author_handle": "string",
+          "timestamp": "string",
+          "retweet_count": "number",
+          "like_count": "number"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample response for a Twitter search query, formatted per instructions.",
+      "data": {
+        "query": "Example keyword search",
+        "total_results": 2
+      },
+      "items": [
+        {
+          "tweet_text": "Just tried the latest Twitter API update\u2014super fast! #TwitterAPI",
+          "author_name": "Jane Doe",
+          "author_handle": "@janedoe",
+          "timestamp": "2024-06-11 15:32:10 UTC",
+          "retweet_count": 12,
+          "like_count": 42
+        },
+        {
+          "tweet_text": "Tips for using advanced search on Twitter: use filters like from:username and #hashtags for precise results.",
+          "author_name": "API Tips",
+          "author_handle": "@apitips",
+          "timestamp": "2024-06-10 20:05:03 UTC",
+          "retweet_count": 8,
+          "like_count": 27
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Twitter Search Agent",
+      "timestamp": "2024-06-12T01:55:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-09T14:25:02.680965",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"10 recent tweets mentioning artificial intelligence, including discussions of AI in art, conferences, industry regulation, and free resources.\",\n    \"data\": {\n      \"query\": \"artificial intelligence\",\n      \"total_results\": 10\n    },\n    \"items\": [\n      {\n        \"tweet_text\": \"Christos Theofilis - Artificial intelligence (AI) Christos Theofilis - computer art, digital art, new media art https://t.co/6y4HZmubLI\",\n        \"author_name\": \"Christos Theofilis Visual Artist\",\n        \"author_handle\": \"visual48566\",\n        \"timestamp\": \"2026-02-09 14:23:41 UTC\",\n        \"retweet_count\": 0,\n        \"like_count\": 0\n      },\n      {\n        \"tweet_text\": \"RT @ChayasClan: \u201cHamas is distributing 500 shekels to approximately 20,000 widows of Hamas militants killed in the war. A demographic calcu\u2026\",\n        \"author_name\": \"Aviva Hadara\ud83c\udf97 \ud83d\udfe6\ud83c\uddee\ud83c\uddf9\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\udde6\ud83c\udde6\ud83c\uddfa\",\n        \"author_handle\": \"AvivaHadara\",\n        \"timestamp\": \"2026-02-09 14:23:40 UTC\",\n        \"retweet_count\": 36,\n        \"like_count\": 0\n      },\n      {\n        \"tweet_text\": \"RT @0x_MaestroNet: Lagos at 8:30 PM.\nDark owns the sky.\nNeon owns the streets.\nWhat was forged today starts compounding under artificial st\u2026\",\n        \"author_name\": \"Supreme Being \ud83d\udc96\",\n        \"author_handle\": \"Supremee_Being\",\n        \"timestamp\": \"2026-02-09 14:23:27 UTC\",\n        \"retweet_count\": 49,\n        \"like_count\": 0\n      },\n      {\n        \"tweet_text\": \"RT @GPX_Press: This man was born in 1870 and claimed to be exactly 155 years old, having witnessed the world\u2019s transformation firsthand\u2014fro\u2026\",\n        \"author_name\": \"Namah Shivay\",\n        \"author_handle\": \"debashisss1000\",\n        \"timestamp\": \"2026-02-09 14:23:24 UTC\",\n        \"retweet_count\": 75,\n        \"like_count\": 0\n      },\n      {\n        \"tweet_text\": \"RT @verge: New York is considering two bills to rein in the AI industry https://t.co/fOtM5f9SuO\",\n        \"author_name\": \"SamAwx7\",\n        \"author_handle\": \"Sam28048595\",\n        \"timestamp\": \"2026-02-09 14:23:20 UTC\",\n        \"retweet_count\": 12,\n        \"like_count\": 0\n      },\n      {\n        \"tweet_text\": \"\ud83d\ude80 Artificial Intelligence for Animal Sciences (AI4AS) Conference \u2014 Abstract Submission deadline is approaching: February 15th!\n \ud83e\udd16\ud83d\udc04\n\nJoin us in Ghent, Belgium \ud83c\udde7\ud83c\uddea, on 29\u201330 June 2026,\n\n\u270d\ufe0fSubmit your abstract and learn more on the official website: https://t.co/sjN1pi4bYj https://t.co/SUqejZZKlY\",\n        \"author_name\": \"EAAPofficial\",\n        \"author_handle\": \"EAAPofficial\",\n        \"timestamp\": \"2026-02-09 14:23:12 UTC\",\n        \"retweet_count\": 0,\n        \"like_count\": 0\n      },\n      {\n        \"tweet_text\": \"RT @Code_Siam: \ud835\udc00\ud835\udc25\ud835\udc25 \ud835\udc0f\ud835\udc1a\ud835\udc22\ud835\udc1d \ud835\udc02\ud835\udc28\ud835\udc2e\ud835\udc2b\ud835\udc2c\ud835\udc1e\ud835\udc2c (\ud835\udc05\ud835\udc2b\ud835\udc1e\ud835\udc1e \ud835\udc1f\ud835\udc28\ud835\udc2b \ud835\udc05\ud835\udc22\ud835\udc2b\ud835\udc2c\ud835\udc2d \ud835\udc0f\ud835\udc1e\ud835\udc28\ud835\udc29\ud835\udc25\ud835\udc1e)\n\n1. Artificial Intelligence\n2. Machine Learning\n3. Cloud Computing\n4. Ethica\u2026\",\n        \"author_name\": \"Ranjana\",\n        \"author_handle\": \"Ranjana415583\",\n        \"timestamp\": \"2026-02-09 14:23:12 UTC\",\n        \"retweet_count\": 96,\n        \"like_count\": 0\n      },\n      {\n        \"tweet_text\": \"RT @NabilMinhaz: All Paid Courses (Free for First 4500 People)\n\ud835\ude63\ud835\ude5a\ud835\ude6c\ud835\ude61\ud835\ude6e \ud835\ude67\ud835\ude5a\ud835\ude61\ud835\ude5a\ud835\ude56\ud835\ude68\ud835\ude5a\ud835\ude59 (PART - 1)\n1. Artificial Intelligence\n2. Machine Learning\n3\u2026\",\n        \"author_name\": \"Mahesh Nune\",\n        \"author_handle\": \"MaheshNune65\",\n        \"timestamp\": \"2026-02-09 14:23:09 UTC\",\n        \"retweet_count\": 48,\n        \"like_count\": 0\n      },\n      {\n        \"tweet_text\": \"RT @manhhuynh2310: Good evening Fam\n\nIn today\u2019s rapidly developing digital age, artificial intelligence is transforming the way people crea\u2026\",\n        \"author_name\": \"Iqra Sohail\",\n        \"author_handle\": \"0x_Iqra1\",\n        \"timestamp\": \"2026-02-09 14:23:01 UTC\",\n        \"retweet_count\": 98,\n        \"like_count\": 0\n      },\n      {\n        \"tweet_text\": \"Christos Theofilis - Artificial intelligence (AI) Christos Theofilis - computer art, digital art, new media art https://t.co/qG0YnJ66tX\",\n        \"author_name\": \"Christos Theofilis Visual Artist\",\n        \"author_handle\": \"visual48566\",\n        \"timestamp\": \"2026-02-09 14:22:55 UTC\",\n        \"retweet_count\": 0,\n        \"like_count\": 0\n      }\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Twitter Search Agent\",\n    \"timestamp\": \"2026-02-09T14:25:00Z\"\n  }\n}"
+  },
+  "test_passed": false
+}

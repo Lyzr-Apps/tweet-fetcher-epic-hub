@@ -1,0 +1,10 @@
+{
+  "agents": [
+    {
+      "name": "Twitter Search Agent",
+      "agent_id": "6989ed9dd23e37d4cef3e2a0",
+      "type": "single",
+      "tools": ["TWITTER_RECENT_SEARCH", "TWITTER_USER_LOOKUP_BY_USERNAME", "TWITTER_POST_LOOKUP_BY_POST_ID"]
+    }
+  ]
+}

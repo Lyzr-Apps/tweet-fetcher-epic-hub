@@ -1,0 +1,66 @@
+{
+  "test_input": "Search for recent tweets about artificial intelligence",
+  "response": {
+    "status": "success",
+    "result": {
+      "summary": "10 recent tweets mentioning artificial intelligence, including discussions of AI in art, conferences, industry regulation, and free resources.",
+      "data": {
+        "query": "artificial intelligence",
+        "total_results": 10
+      },
+      "items": [
+        {
+          "tweet_text": "Christos Theofilis - Artificial intelligence (AI) Christos Theofilis - computer art, digital art, new media art https://t.co/6y4HZmubLI",
+          "author_name": "Christos Theofilis Visual Artist",
+          "author_handle": "visual48566",
+          "timestamp": "2026-02-09 14:23:41 UTC",
+          "retweet_count": 0,
+          "like_count": 0
+        },
+        {
+          "tweet_text": "RT @verge: New York is considering two bills to rein in the AI industry https://t.co/fOtM5f9SuO",
+          "author_name": "SamAwx7",
+          "author_handle": "Sam28048595",
+          "timestamp": "2026-02-09 14:23:20 UTC",
+          "retweet_count": 12,
+          "like_count": 0
+        },
+        {
+          "tweet_text": "Artificial Intelligence for Animal Sciences (AI4AS) Conference - Abstract Submission deadline is approaching: February 15th!",
+          "author_name": "EAAPofficial",
+          "author_handle": "EAAPofficial",
+          "timestamp": "2026-02-09 14:23:12 UTC",
+          "retweet_count": 0,
+          "like_count": 0
+        },
+        {
+          "tweet_text": "RT @manhhuynh2310: Good evening Fam. In today's rapidly developing digital age, artificial intelligence is transforming the way people create...",
+          "author_name": "Iqra Sohail",
+          "author_handle": "0x_Iqra1",
+          "timestamp": "2026-02-09 14:23:01 UTC",
+          "retweet_count": 98,
+          "like_count": 0
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Twitter Search Agent",
+      "timestamp": "2026-02-09T14:25:00Z"
+    }
+  },
+  "field_types": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "query": "string",
+        "total_results": "number"
+      },
+      "items": "array of objects with: tweet_text (string), author_name (string), author_handle (string), timestamp (string), retweet_count (number), like_count (number)"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  }
+}
